@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "chrome-devtools-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--executablePath=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      ]
+    },
+    "microsoft-learn": {
+      "url": "https://learn.microsoft.com/api/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--executable-path=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      ]
+    },
+    "stackoverflow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.stackoverflow.com"
+      ]
+    },
+    "colab-mcp": {
+      "command": "uvx",
+      "args": [
+        "git+https://github.com/googlecolab/colab-mcp"
+      ],
+      "env": {
+        "BROWSER": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" %s"
+      }
+    }
+  }
+}
