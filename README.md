@@ -48,9 +48,14 @@ chmod +x ~/antigravity-mcp-config/sync.sh && ~/antigravity-mcp-config/sync.sh
   - Windows: `powershell -ExecutionPolicy Bypass -File "$HOME\antigravity-mcp-config\sync.ps1"`
   - macOS/Linux: `~/antigravity-mcp-config/sync.sh`
 - **Push changes** you make locally:
-  ```bash
-  git -C ~/antigravity-mcp-config add -A && git -C ~/antigravity-mcp-config commit -m "Update MCP config" && git -C ~/antigravity-mcp-config push
-  ```
+  - **Windows (PowerShell):**
+    ```powershell
+    git -C "$HOME\antigravity-mcp-config" add -A; git -C "$HOME\antigravity-mcp-config" commit -m "Update MCP config"; git -C "$HOME\antigravity-mcp-config" push
+    ```
+  - **macOS / Linux:**
+    ```bash
+    git -C ~/antigravity-mcp-config add -A && git -C ~/antigravity-mcp-config commit -m "Update MCP config" && git -C ~/antigravity-mcp-config push
+    ```
 
 After syncing, restart Antigravity (or refresh in **Plugins > Installed > MCP Servers**).
 
